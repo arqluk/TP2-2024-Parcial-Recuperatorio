@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombreCliente": "Juan Perez",
+    "fecha": "25/11/2025",
+    "hora": "20hs",
+    "cantidadPersonas": 3
+  },
+  {
+    "nombreCliente": "Luisa Juarez",
+    "fecha": "25/11/2025",
+    "hora": "23hs",
+    "cantidadPersonas": 5,
+    "id": 2
+  },
+  {
+    "nombreCliente": "Ana Lopez",
+    "fecha": "25/11/2025",
+    "hora": "21hs",
+    "cantidadPersonas": 6,
+    "id": 3
+  },
+  {
+    "nombreCliente": "Jose Valdez",
+    "fecha": "25/11/2025",
+    "hora": "22hs",
+    "cantidadPersonas": 1,
+    "id": 4
+  },
+  {
+    "nombreCliente": "Eva Nuñez",
+    "fecha": "25/11/2025",
+    "hora": "24hs",
+    "cantidadPersonas": 10,
+    "id": 5
+  }
+]
